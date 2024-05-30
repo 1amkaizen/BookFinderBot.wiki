@@ -1,4 +1,4 @@
-# Deploy GO di koyeb
+# Deploy di koyeb
 
 Untuk men-deploy aplikasi Go Anda di Koyeb sebagai web service, Anda dapat mengikuti langkah-langkah berikut. Saya akan memberikan panduan umum yang dapat Anda sesuaikan dengan kebutuhan spesifik Anda.
 
