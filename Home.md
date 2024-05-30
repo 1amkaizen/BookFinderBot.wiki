@@ -57,7 +57,7 @@ Untuk men-deploy aplikasi Go Anda di Koyeb sebagai web service, Anda dapat mengi
 
 Dengan mengikuti langkah-langkah di atas, Anda akan dapat men-deploy aplikasi Go Anda di Koyeb sebagai web service dengan menggunakan Docker. Pastikan untuk mengatur environment variables yang diperlukan dan memverifikasi bahwa aplikasi Anda berjalan dengan baik setelah deployment.
 
-# Environment Variables
+## Environment Variables
 
 Saat Anda mengonfigurasi aplikasi di Koyeb dan mencapai bagian untuk mengedit environment variables, Anda harus mengisi variabel yang digunakan oleh aplikasi Anda. Berdasarkan kode yang Anda berikan, Anda memerlukan setidaknya satu environment variable: `TELEGRAM_BOT_TOKEN`.
 
@@ -95,7 +95,7 @@ Pastikan environment variable sudah diatur dengan benar karena aplikasi Anda ber
 
 Jika Anda memerlukan contoh langkah tambahan atau visual, saya sarankan merujuk ke dokumentasi resmi Koyeb atau tutorial terkait yang mereka sediakan, karena antarmuka pengguna dapat berubah dari waktu ke waktu.
 
-# Deployment Docker
+## Deployment Docker
 
 Saat Anda mengonfigurasi deployment Docker di Koyeb, Anda perlu memastikan beberapa hal penting seperti lokasi Dockerfile dan entry point. Berikut adalah panduan untuk mengonfigurasi Dockerfile di Koyeb:
 
@@ -147,7 +147,7 @@ Setelah Anda mengisi konfigurasi ini, lanjutkan ke langkah berikutnya dalam pros
 
 Jika Anda mengalami kesulitan atau kesalahan, pastikan untuk memeriksa log build dan deployment yang disediakan oleh Koyeb untuk diagnostik lebih lanjut.
 
-# Jenis Layanan (service type) 
+## Jenis Layanan (service type) 
 
 Di Koyeb, jenis layanan (service type) yang Anda pilih bergantung pada jenis aplikasi yang Anda deploy. Untuk aplikasi Go Anda yang merupakan bot Telegram, Anda biasanya memilih "Web Service" karena aplikasi tersebut berjalan secara terus-menerus dan mendengarkan permintaan (meskipun dalam kasus bot Telegram, permintaan ini datang dari webhook atau polling).
 
