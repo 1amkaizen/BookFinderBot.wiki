@@ -1,7 +1,7 @@
 # Deploy di railway
 
 ### 1. Buat Akun Railway:
-   - Kunjungi situs web Railway di [railway.app](https://railway.app) dan buat akun baru jika Anda belum memiliki satu.
+   - Kunjungi situs web Railway di [railway.app](https://railway.app/?referralCode=v-jhtw) dan buat akun baru jika Anda belum memiliki satu.
 
 ### 2. Buat Aplikasi Baru:
    - Setelah masuk ke dashboard, klik tombol "Create a New Project" atau "New Project".
