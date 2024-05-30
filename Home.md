@@ -24,10 +24,10 @@ Untuk men-deploy aplikasi Go Anda di Koyeb sebagai web service, Anda dapat mengi
      RUN go mod tidy
 
      # Build aplikasi Go
-     RUN go build -o bot-app .
+     RUN go build -o BookFinderBoot .
 
      # Jalankan aplikasi
-     CMD ["./bot-app"]
+     CMD ["./BookFinderBot"]
      ```
 
 3. **Push Dockerfile ke Repositori GitHub**
