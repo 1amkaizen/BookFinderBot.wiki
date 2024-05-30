@@ -206,7 +206,7 @@ Dengan memilih "Web Service" sebagai service type dan mengikuti langkah-langkah 
 
 Setelah Anda berhasil men-deploy aplikasi di Koyeb, Anda dapat memantau status deployment melalui dashboard Koyeb. Berikut adalah cara untuk memeriksa status dan menerima pemberitahuan:
 
-### Pemberitahuan
+## Pemberitahuan
 
 Koyeb mungkin tidak menyediakan notifikasi otomatis melalui email atau layanan lain secara default. Namun, Anda dapat memeriksa status deployment langsung dari dashboard Koyeb. Jika Anda memerlukan notifikasi khusus, Anda mungkin perlu mengonfigurasi layanan monitoring eksternal atau webhook.
 
